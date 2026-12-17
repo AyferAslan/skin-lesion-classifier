@@ -1,0 +1,14 @@
+# Python 3.13
+# Install with: pip install -r requirements.txt
+
+# Deep learning
+torch==2.15.0
+torchvision==0.29.2
+
+# Data handling and plots
+pandas==3.1.2
+matplotlib==3.11.2
+pillow==13.0.0
+
+# Jupyter notebooks
+notebook==7.7.0
